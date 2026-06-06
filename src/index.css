@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-surface: #fbf9f5;
+  --color-brand-surface-dim: #dbdad6;
+  --color-brand-surface-bright: #fbf9f5;
+  --color-brand-surface-container: #efeeea;
+  --color-brand-surface-container-high: #eae8e4;
+  --color-brand-surface-low: #f5f3ef;
+  --color-brand-on-surface: #1b1c1a;
+  --color-brand-on-surface-variant: #464740;
+  
+  --color-brand-primary: #535845;
+  --color-brand-primary-container: #6b705c;
+  --color-brand-on-primary-container: #eff4db;
+  --color-brand-secondary: #58624c;
+  --color-brand-secondary-container: #dce6ca;
+  --color-brand-on-secondary-container: #5e6851;
+  
+  --color-brand-accent-rust: #e86a5e;
+  --color-brand-gray-light: #dadad6;
+  --color-brand-text-main: #333333;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-surface);
+    color: var(--color-brand-text-main);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom fade scrollbar or minimal elements */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-surface-dim);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-on-surface-variant);
+}
+

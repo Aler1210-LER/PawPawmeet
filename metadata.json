@@ -1,0 +1,6 @@
+{
+  "name": "PawPaw",
+  "description": "PawPaw - 为更好地陪伴而生。精选天然宠物零食与用品，让陪伴更安心。支持在线选购优质冻干零食、日常用品、功能性营养品，内置专属 AI 宠物营养师定制推荐健康方案。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
